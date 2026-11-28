@@ -5,21 +5,21 @@ export const qualificationProcesses = {
         description: `De beginnend beroepsbeoefenaar stemt met opdrachtgever en betrokkenen af wat er ontwikkeld moet worden en binnen welke termijn. Hij/zij verzamelt eisen, wensen en specificaties en vertaalt deze naar concrete doelen en een haalbare planning. Tijdens het ontwikkelproces bewaakt hij/zij de voortgang, houdt taken bij en communiceert tijdig over risicos of afwijkingen in planning en doelen.`,
         evidence: [
             {
-                title: "Behoefteanalyse De Recycle Fabriek",
+                title: "B1-K1-W1 Plant werkzaamheden en bewaakt de voortgang",
+                mediaType: "documents",
+                file: "B1-K1-W1 Plant werkzaamheden en bewaakt de voortgang.pdf",
+                type: "document",
+            },
+            {
+                title: "Behoefteanalyse - De Recycle Fabriek 1.2.1",
                 mediaType: "documents",
                 file: "Behoefteanalyse - De Recycle Fabriek 1.2.1.pdf",
                 type: "document",
             },
             {
-                title: "Behoefteanalyse LABOR Arbeidsintegratie Automatisering",
+                title: "Behoefteanalyse Collabotics website",
                 mediaType: "documents",
-                file: "Behoefteanalyse LABOR Arbeidsintegratie Automatisering.pdf",
-                type: "document",
-            },
-            {
-                title: "Behoefteanalyse Collabotics website",
-                mediaType: "documents",
-                file: "Behoefteanalyse Collabotics website.pdf",
+                file: "Behoefteanalyse Collabotics website.pdf",
                 type: "document",
             },
             {
@@ -27,6 +27,12 @@ export const qualificationProcesses = {
                 mediaType: "images",
                 file: "Bevestiging behoefteanalyse Collabotics website.png",
                 type: "image",
+            },
+            {
+                title: "Collabotics YouTrack Gantt chart planning",
+                mediaType: "documents",
+                file: "Collabotics YouTrack Gantt chart planning.pdf",
+                type: "document",
             },
             {
                 title: "Dagelijkse stand-up Collabotics 24 juni",
@@ -56,12 +62,6 @@ export const qualificationProcesses = {
                 title: "Werken in een ontwikkelteam met dagelijkse stand-ups",
                 mediaType: "documents",
                 file: "Werken in een ontwikkelteam met dagelijkse stand-ups.pdf",
-                type: "document",
-            },
-            {
-                title: "YouTrack Gantt chart planning",
-                mediaType: "documents",
-                file: "YouTrack Gantt chart planning.pdf",
                 type: "document",
             },
         ]
