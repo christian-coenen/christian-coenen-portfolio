@@ -353,6 +353,12 @@ export const qualificationProcesses = {
         description: `De beginnend beroepsbeoefenaar presenteert het opgeleverde (deel)product aan opdrachtgever, leidinggevende of team. Hij/zij licht de functionaliteiten en uitgevoerde werkzaamheden toe en toont resultaten zoals ontwerpen, software of testresultaten. Daarnaast beantwoordt hij/zij vragen en legt gemaakte keuzes uit.`,
         evidence: [
             {
+                title: "B1-K2-W2 Presenteert het opgeleverde werk",
+                mediaType: "documents",
+                file: "B1-K2-W2 Presenteert het opgeleverde werk.pdf",
+                type: "document",
+            },
+            {
                 title: "Presentatie Collabotics intern-project (deel 1 van 2)",
                 mediaType: "videos",
                 file: "Presentatie Collabotics intern-project (deel 1 van 2).mp4",
