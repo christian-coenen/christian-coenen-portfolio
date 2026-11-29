@@ -73,15 +73,33 @@ export const qualificationProcesses = {
         description: `De beginnend beroepsbeoefenaar maakt een (deel)ontwerp dat aansluit op de gestelde eisen en wensen. Hij/zij vergelijkt mogelijke oplossingen en werkt het meest geschikte ontwerp uit op basis van de opdracht en planning. Daarbij houdt hij/zij rekening met de ontwikkelomgeving, gebruikte technologieën en eisen rond privacy, ethiek en veiligheid.`,
         evidence: [
             {
-                title: "Flowchart test website Internet.nl",
+                title: "ARTIXIC Technical Architecture & System Design Specifications",
                 mediaType: "documents",
-                file: "Flowchart test website Internet.nl.pdf",
+                file: "ARTIXIC Technical Architecture & System Design Specifications.pdf",
+                type: "document",
+            },
+            {
+                title: "B1-K1-W2 Ontwerpt software",
+                mediaType: "documents",
+                file: "B1-K1-W2 Ontwerpt software.pdf",
+                type: "document",
+            },
+            {
+                title: "Functioneel ontwerp - De Recycle Fabriek 2.2.1",
+                mediaType: "documents",
+                file: "Functioneel ontwerp - De Recycle Fabriek 2.2.1.pdf",
                 type: "document",
             },
             {
                 title: "Functioneel ontwerp Collabotics website",
                 mediaType: "documents",
                 file: "Functioneel ontwerp Collabotics website.pdf",
+                type: "document",
+            },
+            {
+                title: "Technisch ontwerp - De Recycle Fabriek 1.0.0",
+                mediaType: "documents",
+                file: "Technisch ontwerp - De Recycle Fabriek 1.0.0.pdf",
                 type: "document",
             },
             {
