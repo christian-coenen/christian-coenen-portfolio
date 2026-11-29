@@ -197,16 +197,82 @@ export const qualificationProcesses = {
         description: `De beginnend beroepsbeoefenaar stelt testscenario’s op en kiest een passende testvorm en methodiek voor de software. Hij/zij bepaalt de benodigde testomgeving, middelen en testdata en voert de tests uit. Vervolgens analyseert hij/zij de resultaten en trekt conclusies op basis van de bevindingen.`,
         evidence: [
             {
+                title: "ARTIXIC Test Plan",
+                mediaType: "documents",
+                file: "ARTIXIC Test Plan.pdf",
+                type: "document",
+            },
+            {
+                title: "ARTIXIC Test Report",
+                mediaType: "documents",
+                file: "ARTIXIC Test Report.pdf",
+                type: "document",
+            },
+            {
+                title: "B1-K1-W4 Test software",
+                mediaType: "documents",
+                file: "B1-K1-W4 Test software.pdf",
+                type: "document",
+            },
+            {
+                title: "Codestuk ArtdelightOrderConfirmationReader().cs",
+                mediaType: "documents",
+                file: "Codestuk ArtdelightOrderConfirmationReader().cs.pdf",
+                type: "document",
+            },
+            {
+                title: "Codestuk artworks.test.js",
+                mediaType: "documents",
+                file: "Codestuk artworks.test.js.pdf",
+                type: "document",
+            },
+            {
+                title: "Codestuk artworkSubmissions.test.js",
+                mediaType: "documents",
+                file: "Codestuk artworkSubmissions.test.js.pdf",
+                type: "document",
+            },
+            {
+                title: "Codestuk collections.test.js",
+                mediaType: "documents",
+                file: "Codestuk collections.test.js.pdf",
+                type: "document",
+            },
+            {
+                title: "Codestuk getYearOptions.test.js",
+                mediaType: "documents",
+                file: "Codestuk getYearOptions.test.js.pdf",
+                type: "document",
+            },
+            {
+                title: "Codestuk security.test.js",
+                mediaType: "documents",
+                file: "Codestuk security.test.js.pdf",
+                type: "document",
+            },
+            {
+                title: "Demonstratie geautomatiseerde tests en testresultaten ARTIXIC",
+                mediaType: "videos",
+                file: "Demonstratie geautomatiseerde tests en testresultaten ARTIXIC.mp4",
+                type: "video",
+            },
+            {
                 title: "Testplan Pro-Light pdf-automatisering",
                 mediaType: "documents",
                 file: "Testplan Pro-Light pdf-automatisering.pdf",
-                type: "image",
+                type: "document"
             },
             {
                 title: "Testrapport Pro-Light pdf-automatisering",
                 mediaType: "documents",
                 file: "Testrapport Pro-Light pdf-automatisering.pdf",
-                type: "document",
+                type: "document"
+            },
+            {
+                title: "Unit testing Pro-Light pdf-automatisering",
+                mediaType: "videos",
+                file: "Unit testing Pro-Light pdf-automatisering.mp4",
+                type: "video",
             },
         ]
     },
