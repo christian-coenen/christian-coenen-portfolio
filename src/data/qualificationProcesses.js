@@ -283,15 +283,27 @@ export const qualificationProcesses = {
         description: `De beginnend beroepsbeoefenaar analyseert wensen, feedback, testresultaten en meldingen van opdrachtgever of belanghebbenden met betrekking tot software. Hij/zij vertaalt deze input naar concrete voorstellen voor verbetering van de software. Daarbij stemt hij/zij af welke aanpassingen nodig zijn en binnen welke planning deze worden uitgevoerd.`,
         evidence: [
             {
-                title: "Verslag verbetervoorstellen Collabotics website",
+                title: "ARTIXIC Software Improvements",
                 mediaType: "documents",
-                file: "Verslag verbetervoorstellen Collabotics website.pdf",
+                file: "ARTIXIC Software Improvements.pdf",
                 type: "document",
             },
             {
-                title: "YouTrack Gantt chart planning",
+                title: "B1-K1-W5 Doet verbetervoorstellen voor software",
                 mediaType: "documents",
-                file: "YouTrack Gantt chart planning.pdf",
+                file: "B1-K1-W5 Doet verbetervoorstellen voor software.pdf",
+                type: "document",
+            },
+            {
+                title: "Collabotics YouTrack Gantt chart planning",
+                mediaType: "documents",
+                file: "Collabotics YouTrack Gantt chart planning.pdf",
+                type: "document",
+            },
+            {
+                title: "Verslag verbetervoorstellen Collabotics website",
+                mediaType: "documents",
+                file: "Verslag verbetervoorstellen Collabotics website.pdf",
                 type: "document",
             },
         ]
