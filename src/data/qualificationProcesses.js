@@ -315,9 +315,9 @@ export const qualificationProcesses = {
         description: `De beginnend beroepsbeoefenaar voert overleg met de leidinggevende en/of het projectteam over de voortgang van werkzaamheden. Hij/zij informeert over eigen taken en resultaten en brengt ideeën, oplossingen en knelpunten in. Daarnaast vraagt hij/zij waar nodig advies en maakt afspraken over vervolgstappen.`,
         evidence: [
             {
-                title: "Codeconventies Collabotics website",
+                title: "B1-K2-W1 Voert overleg",
                 mediaType: "documents",
-                file: "Codeconventies Collabotics website.pdf",
+                file: "B1-K2-W1 Voert overleg.pdf",
                 type: "document",
             },
             {
