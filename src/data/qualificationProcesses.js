@@ -391,6 +391,18 @@ export const qualificationProcesses = {
         description: `De beginnend beroepsbeoefenaar neemt deel aan de evaluatie na oplevering van een (deel)product. Hij/zij reflecteert op eigen prestaties en het teamproces of de werkwijze. Daarnaast benoemt hij/zij verbeterpunten en geeft indien nodig feedback aan collega’s.`,
         evidence: [
             {
+                title: "B1-K2-W3 Reflecteert op het werk",
+                mediaType: "documents",
+                file: "B1-K2-W3 Reflecteert op het werk.pdf",
+                type: "document",
+            },
+            {
+                title: "Leerresultaten van mijn stage bij Collabotics",
+                mediaType: "documents",
+                file: "Leerresultaten van mijn stage bij Collabotics.pdf",
+                type: "document",
+            },
+            {
                 title: "Reflectieverslag van mijn stage bij Collabotics",
                 mediaType: "documents",
                 file: "Reflectieverslag van mijn stage bij Collabotics.pdf",
@@ -401,6 +413,12 @@ export const qualificationProcesses = {
                 mediaType: "images",
                 file: "Reflectieverslagen stage bij Collabotics e-mail reactie.png",
                 type: "image",
+            },
+            {
+                title: "Verslag begeleidingsgesprekken Collabotics",
+                mediaType: "documents",
+                file: "Verslag begeleidingsgesprekken Collabotics.pdf",
+                type: "document",
             },
         ]
     }
